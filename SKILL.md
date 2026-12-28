@@ -1,6 +1,6 @@
 ---
 name: javascript-advanced
-description: Guide writing, reviewing, debugging, and explaining advanced or subtle JavaScript behavior: this binding (call, apply, bind, new), closures and # private fields, property descriptors, Object.groupBy, Object.freeze/seal, prototypes, ES6 classes, Event Loop ordering, Promises, Fetch error handling, AbortController, Web Workers, Proxy/Reflect traps, Typed Arrays, ArrayBuffer, DataView, SharedArrayBuffer, and Atomics. Use for async race conditions, context/this bugs, object mutation constraints, metaprogramming, binary parsing, or shared-memory concurrency.
+description: "Guide writing, reviewing, debugging, and explaining advanced or subtle JavaScript behavior: this binding (call, apply, bind, new), closures and # private fields, property descriptors, Object.groupBy, Object.freeze/seal, prototypes, ES6 classes, Event Loop ordering, Promises, Fetch error handling, AbortController, Web Workers, Proxy/Reflect traps, Typed Arrays, ArrayBuffer, DataView, SharedArrayBuffer, and Atomics. Use for async race conditions, context/this bugs, object mutation constraints, metaprogramming, binary parsing, or shared-memory concurrency."
 license: MIT
 metadata:
   version: "1.0.0"
